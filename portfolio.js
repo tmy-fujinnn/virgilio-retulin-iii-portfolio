@@ -1,4 +1,3 @@
-/* Edit your details here */
 const CONFIG = {
   name: "Virgilio Retulin III", title: "Aspiring Developer", email: "retulintommy@gmail.com", phone: "+63 966 184 9375",
   location: "Philippines", github: "github.com/tmy-fujinnn",
@@ -17,13 +16,11 @@ const rows = [['Email',CONFIG.email,'mailto:'+CONFIG.email],['Phone',CONFIG.phon
 document.getElementById('info').innerHTML = rows.map(([l,v,h])=>
   h?`<a href="${h}"><span>${l}</span><b>${v}</b></a>`:`<div><span>${l}</span><b>${v}</b></div>`).join('');
 
-/* cursor glow */
 addEventListener('pointermove',e=>{
   document.body.style.setProperty('--mx',e.clientX+'px');
   document.body.style.setProperty('--my',e.clientY+'px');
 });
 
-/* photo: click cycles fact + ring colour */
 const colors=['var(--cyan)','var(--pink)','var(--sun)','var(--coral)'];
 let n=0;
 document.getElementById('blob').addEventListener('click',()=>{
@@ -36,7 +33,6 @@ const showProfileImage=()=>document.getElementById('front').classList.add('has-p
 profileImage.addEventListener('load',showProfileImage);
 if(profileImage.complete && profileImage.naturalWidth>0) showProfileImage();
 
-/* project screenshots: show a placeholder box if an image file is missing */
 document.querySelectorAll('.shot img').forEach(img=>{
   const fallback=()=>{
     const d=document.createElement('div');
@@ -63,7 +59,6 @@ document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',(
   drawQR(b.dataset.mode);
 }));
 
-/* Contact form: validation, alert and thank-you message */
 const form=document.getElementById('contactForm');
 const statusEl=document.getElementById('formStatus');
 form.addEventListener('submit',e=>{
