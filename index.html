@@ -11,15 +11,16 @@
 <body>
 <div class="wrap">
   <header class="nav">
-    <a class="logo" href="#top" id="logo">Tommy</a>
-    <nav class="pills" aria-label="Sections"><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    <a class="logo" href="#top" id="logo"></a>
+    <nav class="pills" aria-label="Sections"><a href="#about">About</a><a href="#tools">Tools</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main id="top">
     <section class="hero" style="padding-top:40px">
       <div>
-        <h1>Hello, I'm <span class="c" data-cfg="first">Tom!</span><span class="o">.</span></h1>
-        <p class="lead">I'm a BSIT 3rd Year Student From PUP Manila. An Aspiring Developer with an interest in Cloud Computing and Software Development, with the drive towards making change and reliable systems for every Filipino. </p>
+        <p class="welcome">Welcome to my portfolio website!</p>
+        <h1>Hello, I'm <span class="c" data-cfg="name"></span><span class="o">.</span></h1>
+        <p class="lead">I'm a BSIT 3rd Year Student From PUP Manila. An Aspiring Developer with an interest in Cloud Computing and Software Development, with the drive towards making change and reliable systems for every Filipino.</p>
         <div class="cta"><a class="btn fill" href="#projects">See my work</a><a class="btn" href="#contact">Say hello</a></div>
       </div>
 
@@ -28,11 +29,7 @@
           <div class="shape" id="front">
             <img class="profile-image" id="profile-image" src="tommy.jpg" alt="Profile photo">
             <div class="photo-placeholder" aria-label="Photo placeholder">
-              <svg viewBox="0 0 96 96" aria-hidden="true">
-                <circle cx="48" cy="34" r="17"/>
-                <path d="M15 88c2-19 15-31 33-31s31 12 33 31"/>
-              </svg>
-              <span>Add your photo as <strong>profile.jpg</strong></span>
+              <svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="34" r="17"/><path d="M15 88c2-19 15-31 33-31s31 12 33 31"/></svg>
             </div>
           </div>
         </button>
@@ -43,6 +40,39 @@
   </main>
 
   <main>
+    <section id="about">
+      <h2>About <span>Me</span></h2>
+      <div class="about">
+        <div class="abox" style="--c:var(--cyan)">
+          <h3>Personal background</h3>
+          <p>I'm a 3rd Year BSIT student at PUP Manila, based in Quezon City. I was a newbie when I came into BSIT, only filled with curiousity and a passion for learning. Now, I'm still paving my way into technology and connecting with the community.</p>
+        </div>
+        <div class="abox" style="--c:var(--pink)">
+          <h3>Educational background</h3>
+          <ul>
+            <li>Bachelor of Science in Information Technology, PUP Manila (3rd year)</li>
+            <li>Far Eastern University - Diliman (STEM) [With High Honors]</li>
+          </ul>
+        </div>
+        <div class="abox" style="--c:var(--sun)">
+          <h3>Hobbies and interests</h3>
+          <ul>
+            <li>Writing</li>
+            <li>Music</li>
+            <li>Sleeping</li>
+          </ul>
+        </div>
+        <div class="abox" style="--c:var(--violet)">
+          <h3>Goals and ambitions</h3>
+          <ol>
+            <li>Grow as a cloud and software developer</li>
+            <li>Make profounding impact to the Filipino Tech Community</li>
+            <li>Contribute to open-source projects</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
     <section id="tools">
       <h2>Tools &amp; <span>Frameworks I use.</span></h2>
       <div class="bento">
@@ -52,34 +82,58 @@
       </div>
     </section>
 
+    <section id="skills">
+      <h2>Skills <span>Overview</span></h2>
+      <div class="skilltable-wrap">
+        <table class="skills">
+          <thead><tr><th>Skill</th><th>Category</th><th>Where I use it</th></tr></thead>
+          <tbody>
+            <tr><td>HTML</td><td>Frontend</td><td>For basic website frameworks and blueprint</td></tr>
+            <tr><td>CSS</td><td>Frontend</td><td>Simple designs and tailor according to users' needs</td></tr>
+            <tr><td>JavaScript</td><td>Frontend</td><td>Basic interactivity and functionality</td></tr>
+            <tr><td>Python</td><td>Backend and data</td><td>Data Analytics and Visualization</td></tr>
+            <tr><td>Java</td><td>Backend</td><td>GUIs and Backend integrations</td></tr>
+            <tr><td>C</td><td>Backend</td><td>Simple and Operating Systems</td></tr>
+            <tr><td>MySQL</td><td>Database</td><td>Database Management</td></tr>
+            <tr><td>Communication Skills</td><td>Soft skill</td><td>Content writing and engagement roles</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     <section id="projects">
       <h2>Projects <span>Made</span></h2>
       <div class="projects">
         <article class="proj" style="--c:var(--cyan)">
+          <figure class="shot"><img src="efps-3.png" alt="BIR eFPS redesign screenshot"><figcaption>eFPS Website Redesign Home Page</figcaption></figure>
           <h3>BIR eFPS redesign</h3>
           <p>A redesign of the outdated, complicated, error-proned, BIR eFPS website with clearer layouts and smoother interactions, so filing feels easier.</p>
           <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
           <a class="go" href="https://group4-hci-bir-efps-redesign.vercel.app/">View project</a>
         </article>
         <article class="proj" style="--c:var(--pink)">
+          <figure class="shot"><img src="q-easy.png" alt="QEasy ID application system screenshot"><figcaption>The QEasy Home Screen</figcaption></figure>
           <h3>QEasy ID application system</h3>
           <p>A CRUD system for handling ID applications and records: create, view, update and delete entries in one place. (<i>Not Deployed</i>)</p>
           <div class="chips"><span class="chip">Java</span><span class="chip">MySQL</span></div>
           <a class="go" href="https://github.com/tmy-fujinnn/java-final-project">View project</a>
         </article>
         <article class="proj" style="--c:var(--sun)">
+          <figure class="shot"><img src="weather-app.png" alt="Basic Weather App screenshot"><figcaption>Searching the weather in a Philippine city</figcaption></figure>
           <h3>Basic Weather App</h3>
           <p>Search the weather of places around the world with WeatherAPI. I mainly use it to check conditions across the Philippines.</p>
           <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
-          <a class="go" href="https://github.com/tmy-fujinnn/tmy-weather-app">View project</a>
+          <a class="go" href="https://tmy-weather-app.vercel.app/">View project</a>
         </article>
         <article class="proj" style="--c:var(--violet)">
+          <figure class="shot"><img src="mnl_traffic.png" alt="Traffic Incident Analytics dashboard screenshot"><figcaption>The traffic incident analytics dashboard</figcaption></figure>
           <h3>Metro Manila Traffic Incident Analytics</h3>
           <p>A desktop data analysis dashboard analyzing traffic incident records across Metro Manila, producing statistical visual trends and clean spatial data breakdowns. Try it on your own device!</p>
           <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">Tkinter</span></div>
           <a class="go" href="https://github.com/tmy-fujinnn/FINAL-PROJECT" aria-label="View Traffic Analytics project">View project</a>
         </article>
         <article class="proj" style="--c:var(--pink)">
+          <figure class="shot"><img src="show_wmpi.png" alt="NCR Wet Market Price Index chart"><figcaption>WMPI actual values, fit and forecast</figcaption></figure>
           <h3>NCR Wet Market Price Index</h3>
           <p>A time series analysis of wet market price inflation in Metro Manila using PSA data, forecasting prices six months ahead and comparing supply-shock scenarios.</p>
           <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span></div>
@@ -89,64 +143,33 @@
     </section>
 
     <section id="certs">
-  <h2>Courses &amp; <span>certifications</span></h2>
-  <div class="certs">
-    <article class="cert" style="--c:var(--cyan)">
-      <span class="yr">2026</span>
-      <h3>Workato Foundations | Level 2 Certification</h3>
-      <div class="by">Workato Academy</div>
-      <a href="https://drive.google.com/file/d/1-EAzJZllIrCPSbwnUTQr4KzGfjqRpeIn/view?usp=sharing" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--cyan)">
-      <span class="yr">2026</span>
-      <h3>Workato Foundations | Level 1 Certification</h3>
-      <div class="by">Workato Academy</div>
-      <a href="https://drive.google.com/file/d/1Q1oBO2DtKqJvfDSl3GH0g5lIsT_sIBqF/view?usp=sharing" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--cyan)">
-      <span class="yr">2026</span>
-      <h3>Networking Basics | Certification</h3>
-      <div class="by">Cisco Networking Academy</div>
-      <a href="https://drive.google.com/file/d/1Q1oBO2DtKqJvfDSl3GH0g5lIsT_sIBqF/view?usp=sharing" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--cyan)">
-      <span class="yr">2026</span>
-      <h3>Networking Basics | Certification</h3>
-      <div class="by">Cisco Networking Academy</div>
-      <a href="https://drive.google.com/file/d/1cecsGTtsgv9zlRUlCPYjC-HlU4FAhE2m/view?usp=sharing" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--cyan)">
-      <span class="yr">2026</span>
-      <h3>HTML Essentials | Certification</h3>
-      <div class="by">DICT - Cisco Networking Academy</div>
-      <a href="https://drive.google.com/file/d/10fnsYJ1igd6KldQfZPV8h8fCzHVBNyz_/view?usp=sharing" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--cyan)">
-      <span class="yr">2026</span>
-      <h3>Understanding Cloud Computing | Course</h3>
-      <div class="by">DataCamp</div>
-      <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/a8cd20da64d50efb24513adba5e160fa632ed55a?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--pink)">
-      <span class="yr">2025</span>
-      <h3>Introduction to Python | Course</h3>
-      <div class="by">DataCamp</div>
-      <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/0a95c7fda8408f086bbf86db4fac5f16dce307bc?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--sun)">
-      <span class="yr">2024</span>
-      <h3>Introduction to Cybersecurity | Certification</h3>
-      <div class="by">Cisco Networking Academy</div>
-      <a href="https://drive.google.com/file/d/1vA1isb-SBUh5XGYErWR5Sk7HHmzz72CL/view?usp=sharing" aria-label="View credential">View credential</a>
-    </article>
-    <article class="cert" style="--c:var(--sun)">
-      <span class="yr">2024</span>
-      <h3>Introduction to IoT | Certification</h3>
-      <div class="by">Cisco Networking Academy</div>
-      <a href="https://drive.google.com/file/d/1LFkSOaH8Ux6jJ5Q8KPcBWnqwART1uz63/view?usp=sharing" aria-label="View credential">View credential</a>
-    </article>
-  </div>
-</section>
+      <h2>Courses &amp; <span>Certifications</span></h2>
+      <div class="certs">
+        <article class="cgroup" style="--c:var(--cyan)">
+          <h3>Workato Academy <span class="count">2</span></h3>
+          <ul>
+            <li><a href="https://drive.google.com/file/d/1-EAzJZllIrCPSbwnUTQr4KzGfjqRpeIn/view?usp=sharing"><span class="t">Workato Foundations | Level 2</span><span class="y">2026</span></a></li>
+            <li><a href="https://drive.google.com/file/d/1Q1oBO2DtKqJvfDSl3GH0g5lIsT_sIBqF/view?usp=sharing"><span class="t">Workato Foundations | Level 1</span><span class="y">2026</span></a></li>
+          </ul>
+        </article>
+        <article class="cgroup" style="--c:var(--sun)">
+          <h3>Cisco Networking Academy <span class="count">4</span></h3>
+          <ul>
+            <li><a href="https://drive.google.com/file/d/1cecsGTtsgv9zlRUlCPYjC-HlU4FAhE2m/view?usp=sharing"><span class="t">Networking Basics</span><span class="y">2026</span></a></li>
+            <li><a href="https://drive.google.com/file/d/10fnsYJ1igd6KldQfZPV8h8fCzHVBNyz_/view?usp=sharing"><span class="t">HTML Essentials (DICT)</span><span class="y">2026</span></a></li>
+            <li><a href="https://drive.google.com/file/d/1vA1isb-SBUh5XGYErWR5Sk7HHmzz72CL/view?usp=sharing"><span class="t">Introduction to Cybersecurity</span><span class="y">2024</span></a></li>
+            <li><a href="https://drive.google.com/file/d/1LFkSOaH8Ux6jJ5Q8KPcBWnqwART1uz63/view?usp=sharing"><span class="t">Introduction to IoT</span><span class="y">2024</span></a></li>
+          </ul>
+        </article>
+        <article class="cgroup" style="--c:var(--pink)">
+          <h3>DataCamp <span class="count">2</span></h3>
+          <ul>
+            <li><a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/a8cd20da64d50efb24513adba5e160fa632ed55a?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"><span class="t">Understanding Cloud Computing</span><span class="y">2026</span></a></li>
+            <li><a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/0a95c7fda8408f086bbf86db4fac5f16dce307bc?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa"><span class="t">Introduction to Python</span><span class="y">2025</span></a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
 
     <section id="experience">
       <h2>My <span>Experience and Leadership</span></h2>
@@ -191,11 +214,18 @@
         <div>
           <h3>Let's Connect.</h3>
           <div class="info" id="info"></div>
+          <form class="cform" id="contactForm" novalidate>
+            <label for="cName">Name<input id="cName" type="text" autocomplete="name" placeholder="Your name"></label>
+            <label for="cEmail">Email address<input id="cEmail" type="email" autocomplete="email" placeholder="you@example.com"></label>
+            <label for="cMsg">Message<textarea id="cMsg" placeholder="Write your message here"></textarea></label>
+            <button class="btn fill" type="submit">Submit</button>
+            <div class="status" id="formStatus" role="status"></div>
+          </form>
         </div>
       </div>
     </section>
   </main>
-  <footer>&copy;<span id="yr"></span> <span data-cfg="name"></span></footer>
+  <footer>&copy; <span id="yr"></span> <span data-cfg="name"></span></footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
